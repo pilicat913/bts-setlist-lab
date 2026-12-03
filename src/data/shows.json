@@ -104,7 +104,7 @@
         }
       ]
     },
-    "dataUpdatedAt": "2026-11-22"
+    "dataUpdatedAt": "2026-12-04"
   },
   "shows": [
     {
@@ -2890,18 +2890,37 @@
       "countryCode": "TH",
       "region": "asia",
       "venue": "Rajamangala National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "outro-love-is-not-over",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "boyz-with-fun",
+          "slot": 2,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [],
+      "notes": [
+        "随机曲目以站长核实版为准（站长于 2026-12-04 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-12-04，Wikipedia、KPopGo、The Honey Pop 尚未收录本场随机曲目，有报道后补充来源。"
+      ],
       "sources": [
+        "user-notes-bangkok-d1",
         "wiki",
         "livenation",
         "usbtsarmy"
       ],
-      "lastVerifiedAt": "2026-10-15",
-      "moments": []
+      "lastVerifiedAt": "2026-12-04",
+      "moments": [
+        "现场为 Jin 庆生 · Happy Jin's Birthday"
+      ],
+      "notesEn": [
+        "Surprise songs per the editor's own verification (confirmed 2026-12-04); TRACK 01 / 02 order follows the editor. As of 2026-12-04, Wikipedia, KPopGo and The Honey Pop had not yet listed this show's surprise songs; sources will be added once available."
+      ]
     },
     {
       "showId": "arirang-2026-12-05-bangkok",
