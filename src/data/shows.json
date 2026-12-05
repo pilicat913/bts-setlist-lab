@@ -104,7 +104,7 @@
         }
       ]
     },
-    "dataUpdatedAt": "2026-12-04"
+    "dataUpdatedAt": "2026-12-06"
   },
   "shows": [
     {
@@ -2936,18 +2936,42 @@
       "countryCode": "TH",
       "region": "asia",
       "venue": "Rajamangala National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "pied-piper",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "whalien-52",
+          "slot": 2,
+          "form": "unspecified"
+        },
+        {
+          "songId": "anpanman",
+          "slot": 3,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [],
+      "notes": [
+        "本场演唱了三首随机曲目：据站长说明，因现场大屏故障而多加了一首。",
+        "随机曲目以站长核实版为准（站长于 2026-12-06 确认）；TRACK 01 / 02 / 03 顺序按站长给出的顺序。截至 2026-12-06 暂无公开报道，有报道后补充来源。"
+      ],
       "sources": [
+        "user-notes-bangkok-d2",
         "wiki",
         "livenation",
         "usbtsarmy"
       ],
-      "lastVerifiedAt": "2026-10-15",
-      "moments": []
+      "lastVerifiedAt": "2026-12-06",
+      "moments": [],
+      "notesEn": [
+        "Three surprise songs were performed at this show; per the editor, an extra song was added because of a malfunction of the venue's screens.",
+        "Surprise songs per the editor's own verification (confirmed 2026-12-06); TRACK 01 / 02 / 03 order follows the editor. As of 2026-12-06 no public report had named this show's surprise songs; sources will be added once available."
+      ]
     },
     {
       "showId": "arirang-2026-12-06-bangkok",
