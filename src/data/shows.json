@@ -2380,7 +2380,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "随机曲目以 dsn.pe 报道与站长校对版为准（两者一致）；dsn.pe 注明顺序仍在核实，TRACK 01 / 02 顺序以站长校对版为准。截至 2026-10-15，Wikipedia、KPopGo 尚未收录本场。"
+        "随机曲目以 dsn.pe 报道与站长校对版为准（两者一致）；dsn.pe 注明顺序仍在核实，TRACK 01 / 02 顺序以站长校对版为准。"
       ],
       "sources": [
         "dsn-santiago-d1",
@@ -2393,7 +2393,7 @@
         "现场为 Jimin 庆生 · Happy Jimin's Birthday"
       ],
       "notesEn": [
-        "Surprise songs per dsn.pe and the editor's own notes (both agree); dsn.pe says the order was still being verified, so TRACK 01 / 02 order follows the editor's notes. Wikipedia and KPopGo had not covered this show as of 2026-10-15."
+        "Surprise songs per dsn.pe and the editor's own notes (both agree); dsn.pe says the order was still being verified, so TRACK 01 / 02 order follows the editor's notes."
       ]
     },
     {
@@ -2426,7 +2426,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "随机曲目以 dsn.pe 报道与站长校对版为准（两者一致）；dsn.pe 未写明演唱顺序，TRACK 01 / 02 顺序以站长校对版为准。dsn.pe 称这是 Heartbeat 首次现场演出。截至 2026-10-17，Wikipedia、KPopGo 尚未收录本场。",
+        "随机曲目以 dsn.pe 报道与站长校对版为准（两者一致）；dsn.pe 未写明演唱顺序，TRACK 01 / 02 顺序以站长校对版为准。dsn.pe 称这是 Heartbeat 首次现场演出。",
         "KPopGo（2026-10-22 查阅）记录的顺序为 Telepathy → Heartbeat，与站长校对版相反；目前仍按站长校对版顺序。"
       ],
       "sources": [
@@ -2438,7 +2438,7 @@
       "lastVerifiedAt": "2026-10-17",
       "moments": [],
       "notesEn": [
-        "Surprise songs per dsn.pe and the editor's own notes (both agree); dsn.pe does not give the order, so TRACK 01 / 02 order follows the editor's notes. dsn.pe reports this was Heartbeat's first-ever live performance. Wikipedia and KPopGo had not covered this show as of 2026-10-17.",
+        "Surprise songs per dsn.pe and the editor's own notes (both agree); dsn.pe does not give the order, so TRACK 01 / 02 order follows the editor's notes. dsn.pe reports this was Heartbeat's first-ever live performance.",
         "KPopGo (checked 2026-10-22) lists the order as Telepathy → Heartbeat, the reverse of the editor's notes; the editor's order is kept for now."
       ]
     },
@@ -2471,9 +2471,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-10-18 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-18，Wikipedia、KPopGo 及智利 / 秘鲁主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-santiago-d3",
         "wiki",
@@ -2481,9 +2479,7 @@
       ],
       "lastVerifiedAt": "2026-10-18",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-10-18); TRACK 01 / 02 order follows the editor. As of 2026-10-18 no public surprise-song coverage of this show was found on Wikipedia, KPopGo or major Chilean / Peruvian media; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-10-21-laplata",
@@ -2515,8 +2511,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。",
-        "随机曲目以站长核实版为准（站长于 2026-10-22 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-22，Wikipedia、KPopGo 及 La Nación、El Día、Diario Panorama、minutouno 等阿根廷媒体的报道尚未写出本场随机曲目，有报道后补充来源。"
+        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。"
       ],
       "sources": [
         "user-notes-laplata-d1",
@@ -2526,8 +2521,7 @@
       "lastVerifiedAt": "2026-10-22",
       "moments": [],
       "notesEn": [
-        "Estadio Único is in La Plata, Buenos Aires Province.",
-        "Surprise songs per the editor's own verification (confirmed 2026-10-22); TRACK 01 / 02 order follows the editor. As of 2026-10-22, Wikipedia, KPopGo and Argentine media coverage (La Nación, El Día, Diario Panorama, minutouno) had not named this show's surprise songs; sources will be added once available."
+        "Estadio Único is in La Plata, Buenos Aires Province."
       ]
     },
     {
@@ -2560,8 +2554,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。",
-        "随机曲目以站长核实版为准（站长于 2026-10-24 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-24，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
+        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。"
       ],
       "sources": [
         "user-notes-laplata-d2",
@@ -2571,8 +2564,7 @@
       "lastVerifiedAt": "2026-10-24",
       "moments": [],
       "notesEn": [
-        "Estadio Único is in La Plata, Buenos Aires Province.",
-        "Surprise songs per the editor's own verification (confirmed 2026-10-24); TRACK 01 / 02 order follows the editor. As of 2026-10-24, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
+        "Estadio Único is in La Plata, Buenos Aires Province."
       ]
     },
     {
@@ -2605,8 +2597,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。",
-        "随机曲目以站长核实版为准（站长于 2026-10-25 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-25，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
+        "场馆 Estadio Único 位于布宜诺斯艾利斯省 La Plata。"
       ],
       "sources": [
         "user-notes-laplata-d3",
@@ -2616,8 +2607,7 @@
       "lastVerifiedAt": "2026-10-25",
       "moments": [],
       "notesEn": [
-        "Estadio Único is in La Plata, Buenos Aires Province.",
-        "Surprise songs per the editor's own verification (confirmed 2026-10-25); TRACK 01 / 02 order follows the editor. As of 2026-10-25, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
+        "Estadio Único is in La Plata, Buenos Aires Province."
       ]
     },
     {
@@ -2649,9 +2639,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-10-29 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-29，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-saopaulo-d1",
         "wiki",
@@ -2659,9 +2647,7 @@
       ],
       "lastVerifiedAt": "2026-10-29",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-10-29); TRACK 01 / 02 order follows the editor. As of 2026-10-29, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-10-30-saopaulo",
@@ -2692,9 +2678,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-10-31 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-10-31，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-saopaulo-d2",
         "wiki",
@@ -2702,9 +2686,7 @@
       ],
       "lastVerifiedAt": "2026-10-31",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-10-31); TRACK 01 / 02 order follows the editor. As of 2026-10-31, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-10-31-saopaulo",
@@ -2735,9 +2717,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-11-01 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-11-01，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-saopaulo-d3",
         "wiki",
@@ -2745,9 +2725,7 @@
       ],
       "lastVerifiedAt": "2026-11-01",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-11-01); TRACK 01 / 02 order follows the editor. As of 2026-11-01, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-11-19-kaohsiung",
@@ -2817,9 +2795,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-11-21 演出当晚确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-11-21，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-kaohsiung-d2",
         "wiki",
@@ -2828,9 +2804,7 @@
       ],
       "lastVerifiedAt": "2026-11-21",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed on show night, 2026-11-21); TRACK 01 / 02 order follows the editor. As of 2026-11-21, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-11-22-kaohsiung",
@@ -2861,9 +2835,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-11-22 演出当晚确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-11-22，Wikipedia、KPopGo 及主流媒体尚未查到本场随机曲目的公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-kaohsiung-d3",
         "wiki",
@@ -2872,9 +2844,7 @@
       ],
       "lastVerifiedAt": "2026-11-22",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed on show night, 2026-11-22); TRACK 01 / 02 order follows the editor. As of 2026-11-22, no public report from Wikipedia, KPopGo or mainstream media had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-12-03-bangkok",
@@ -2905,9 +2875,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-12-04 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-12-04，Wikipedia、KPopGo、The Honey Pop 尚未收录本场随机曲目，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-bangkok-d1",
         "wiki",
@@ -2918,9 +2886,7 @@
       "moments": [
         "现场为 Jin 庆生 · Happy Jin's Birthday"
       ],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-12-04); TRACK 01 / 02 order follows the editor. As of 2026-12-04, Wikipedia, KPopGo and The Honey Pop had not yet listed this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-12-05-bangkok",
@@ -2957,8 +2923,7 @@
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [
-        "本场演唱了三首随机曲目：据站长说明，因现场大屏故障而多加了一首。",
-        "随机曲目以站长核实版为准（站长于 2026-12-06 确认）；TRACK 01 / 02 / 03 顺序按站长给出的顺序。截至 2026-12-06 暂无公开报道，有报道后补充来源。"
+        "本场演唱了三首随机曲目：据站长说明，因现场大屏故障而多加了一首。"
       ],
       "sources": [
         "user-notes-bangkok-d2",
@@ -2969,8 +2934,7 @@
       "lastVerifiedAt": "2026-12-06",
       "moments": [],
       "notesEn": [
-        "Three surprise songs were performed at this show; per the editor, an extra song was added because of a malfunction of the venue's screens.",
-        "Surprise songs per the editor's own verification (confirmed 2026-12-06); TRACK 01 / 02 / 03 order follows the editor. As of 2026-12-06 no public report had named this show's surprise songs; sources will be added once available."
+        "Three surprise songs were performed at this show; per the editor, an extra song was added because of a malfunction of the venue's screens."
       ]
     },
     {
@@ -3002,9 +2966,7 @@
       ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [
-        "随机曲目以站长核实版为准（站长于 2026-12-07 确认）；TRACK 01 / 02 顺序按站长给出的顺序。截至 2026-12-07 暂无公开报道，有报道后补充来源。"
-      ],
+      "notes": [],
       "sources": [
         "user-notes-bangkok-d3",
         "wiki",
@@ -3013,9 +2975,7 @@
       ],
       "lastVerifiedAt": "2026-12-07",
       "moments": [],
-      "notesEn": [
-        "Surprise songs per the editor's own verification (confirmed 2026-12-07); TRACK 01 / 02 order follows the editor. As of 2026-12-07 no public report had named this show's surprise songs; sources will be added once available."
-      ]
+      "notesEn": []
     },
     {
       "showId": "arirang-2026-12-12-kualalumpur",
