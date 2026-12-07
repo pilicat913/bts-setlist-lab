@@ -167,14 +167,16 @@ export default function Archive() {
             {show.notes.length > 0 && (
               <ul className="notes">{showNotes(show, lang).map((n) => <li key={n}>{n}</li>)}</ul>
             )}
-            <div className="srcline">
-              <span className="srcline__k">SOURCES</span>
-              {show.sources.map((k) => (
-                sources[k]?.url
-                  ? <a key={k} href={sources[k].url} target="_blank" rel="noreferrer">{sourceLabel(sources[k].label, lang)}</a>
-                  : <span key={k}>{sourceLabel(sources[k]?.label ?? k, lang)}</span>
-              ))}
-            </div>
+            {show.sources.length > 0 && (
+              <div className="srcline">
+                <span className="srcline__k">SOURCES</span>
+                {show.sources.map((k) => (
+                  sources[k]?.url
+                    ? <a key={k} href={sources[k].url} target="_blank" rel="noreferrer">{sourceLabel(sources[k].label, lang)}</a>
+                    : <span key={k}>{sourceLabel(sources[k]?.label ?? k, lang)}</span>
+                ))}
+              </div>
+            )}
             <div className="srcline">
               <span className="srcline__k">LAST VERIFIED</span>
               <span className="mono">{show.lastVerifiedAt}</span>

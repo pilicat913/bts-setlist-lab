@@ -77,12 +77,6 @@
     "type": "fan-org",
     "accessedAt": "2026-10-15"
   },
-  "user-notes": {
-    "label": "站长校对版（逐场备忘录，2026-10-15）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-15"
-  },
   "dsn-santiago-d1": {
     "label": "DSN · BTS en Chile 14 de octubre: así fue su primer concierto",
     "url": "https://dsn.pe/bts-en-chile-14-de-octubre-asi-fue-su-primer-concierto-el-setlist-completo-y-los-momentos-que-emocionaron-a-army/",
@@ -100,83 +94,5 @@
     "url": "https://dsn.pe/bts-hace-historia-en-chile-este-16-de-octubre-cantan-heartbeat-por-primera-vez-en-vivo/",
     "type": "media",
     "accessedAt": "2026-10-17"
-  },
-  "user-notes-santiago-d2": {
-    "label": "站长校对版（圣地亚哥 DAY 02，2026-10-17）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-17"
-  },
-  "user-notes-santiago-d3": {
-    "label": "站长校对版（圣地亚哥 DAY 03，2026-10-18）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-18"
-  },
-  "user-notes-laplata-d1": {
-    "label": "站长校对版（布宜诺斯艾利斯 DAY 01，2026-10-22）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-22"
-  },
-  "user-notes-laplata-d2": {
-    "label": "站长校对版（布宜诺斯艾利斯 DAY 02，2026-10-24）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-24"
-  },
-  "user-notes-laplata-d3": {
-    "label": "站长校对版（布宜诺斯艾利斯 DAY 03，2026-10-25）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-25"
-  },
-  "user-notes-saopaulo-d1": {
-    "label": "站长校对版（圣保罗 DAY 01，2026-10-29）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-29"
-  },
-  "user-notes-saopaulo-d2": {
-    "label": "站长校对版（圣保罗 DAY 02，2026-10-31）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-10-31"
-  },
-  "user-notes-saopaulo-d3": {
-    "label": "站长校对版（圣保罗 DAY 03，2026-11-01）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-11-01"
-  },
-  "user-notes-kaohsiung-d2": {
-    "label": "站长校对版（高雄 DAY 02，2026-11-21）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-11-21"
-  },
-  "user-notes-kaohsiung-d3": {
-    "label": "站长校对版（高雄 DAY 03，2026-11-22）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-11-22"
-  },
-  "user-notes-bangkok-d1": {
-    "label": "站长校对版（曼谷 DAY 01，2026-12-03）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-12-04"
-  },
-  "user-notes-bangkok-d2": {
-    "label": "站长校对版（曼谷 DAY 02，2026-12-05）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-12-06"
-  },
-  "user-notes-bangkok-d3": {
-    "label": "站长校对版（曼谷 DAY 03，2026-12-06）",
-    "url": "",
-    "type": "editor",
-    "accessedAt": "2026-12-07"
   }
 }
