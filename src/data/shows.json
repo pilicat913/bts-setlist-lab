@@ -2917,16 +2917,24 @@
       "countryCode": "MY",
       "region": "asia",
       "venue": "TM National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "path",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "i-need-u",
+          "slot": 2,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [],
-      "sources": [
-        "wiki",
-        "livenation"
-      ],
-      "lastVerifiedAt": "2026-10-15",
+      "sources": [],
+      "lastVerifiedAt": "2026-12-13",
       "moments": []
     },
     {
