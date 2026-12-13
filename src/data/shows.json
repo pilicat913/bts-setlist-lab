@@ -104,7 +104,7 @@
         }
       ]
     },
-    "dataUpdatedAt": "2026-12-07"
+    "dataUpdatedAt": "2026-12-13"
   },
   "shows": [
     {
@@ -2882,17 +2882,22 @@
       "countryCode": "MY",
       "region": "asia",
       "venue": "TM National Stadium",
-      "status": "UPCOMING",
+      "status": "PENDING",
       "surpriseSongs": [],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [],
+      "notes": [
+        "待核实（2026-12-13 查询）：Malay Mail、The Vibes 等当地媒体已报道首晚（约 9.2 万人、雨中开演、成员说马来语问候），但未提及随机曲目；Wikipedia、KPopGo、Forbes 汇总页均尚未更新至吉隆坡。仅有粉丝统计账号称第一首为 Look Here，缺少第二首及两个独立来源，暂不录入。"
+      ],
       "sources": [
         "wiki",
         "livenation"
       ],
       "lastVerifiedAt": "2026-10-15",
-      "moments": []
+      "moments": [],
+      "notesEn": [
+        "Pending (checked 2026-12-13): local media (Malay Mail, The Vibes) covered night 1 — ~92,000 fans, rain delay, Malay greetings — but did not name the surprise songs; Wikipedia, KPopGo and Forbes trackers had not yet been updated for Kuala Lumpur. Only a fan stats account reported the first song as Look Here; the second song and two independent sources are still missing."
+      ]
     },
     {
       "showId": "arirang-2026-12-13-kualalumpur",
