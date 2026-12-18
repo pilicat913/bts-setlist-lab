@@ -94,5 +94,23 @@
     "url": "https://dsn.pe/bts-hace-historia-en-chile-este-16-de-octubre-cantan-heartbeat-por-primera-vez-en-vivo/",
     "type": "media",
     "accessedAt": "2026-10-17"
+  },
+  "bandwagon-singapore-d1": {
+    "label": "Bandwagon · BTS bring the house down with Singlish, surprise songs & a spectacular Singapore comeback",
+    "url": "https://www.bandwagon.asia/articles/bts-make-a-triumphant-singapore-return-with-singlish-surprise-songs-plenty-of-swagger-gig-report",
+    "type": "media",
+    "accessedAt": "2026-12-18"
+  },
+  "straitstimes-singapore-d1": {
+    "label": "The Straits Times（Head Topics 摘要）· BTS Deliver Sold-Out Singapore Opener With Singlish Banter",
+    "url": "https://sg.headtopics.com/news/bts-deliver-sold-out-singapore-opener-with-singlish-banter-90828519",
+    "type": "media",
+    "accessedAt": "2026-12-18"
+  },
+  "cna-singapore-d1": {
+    "label": "CNA（KhanList 转载）· BTS Arirang Singapore concert",
+    "url": "https://khanlist.com/story/bts-arirang-singapore-concert-k-pop-royalty-and-armys-bring-c660b4f2",
+    "type": "media",
+    "accessedAt": "2026-12-18"
   }
 }

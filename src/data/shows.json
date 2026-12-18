@@ -104,7 +104,7 @@
         }
       ]
     },
-    "dataUpdatedAt": "2026-12-13"
+    "dataUpdatedAt": "2026-12-18"
   },
   "shows": [
     {
@@ -2951,16 +2951,28 @@
       "countryCode": "SG",
       "region": "asia",
       "venue": "Singapore National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "let-me-know",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "im-fine",
+          "slot": 2,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [],
       "sources": [
-        "wiki",
-        "livenation"
+        "bandwagon-singapore-d1",
+        "straitstimes-singapore-d1",
+        "cna-singapore-d1"
       ],
-      "lastVerifiedAt": "2026-10-15",
+      "lastVerifiedAt": "2026-12-18",
       "moments": []
     },
     {
