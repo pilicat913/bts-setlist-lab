@@ -104,7 +104,7 @@
         }
       ]
     },
-    "dataUpdatedAt": "2026-12-18"
+    "dataUpdatedAt": "2026-12-25"
   },
   "shows": [
     {
@@ -2989,16 +2989,28 @@
       "countryCode": "SG",
       "region": "asia",
       "venue": "Singapore National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "coffee",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "blood-sweat-tears",
+          "slot": 2,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
       "notes": [],
       "sources": [
-        "wiki",
-        "livenation"
+        "tatler-singapore",
+        "kpopstarz-singapore-d4",
+        "bandwagon-singapore-moments"
       ],
-      "lastVerifiedAt": "2026-10-15",
+      "lastVerifiedAt": "2026-12-25",
       "moments": []
     },
     {
@@ -3015,17 +3027,40 @@
       "countryCode": "SG",
       "region": "asia",
       "venue": "Singapore National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "outro-propose",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "intro-skool-luv-affair",
+          "slot": 2,
+          "form": "unspecified"
+        },
+        {
+          "songId": "just-one-day",
+          "slot": 3,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [],
-      "sources": [
-        "wiki",
-        "livenation"
+      "notes": [
+        "本场演唱了三首随机歌曲，均出自 Skool Luv Affair（2014）。Bandwagon 在本场段落后提到 Spring Day，但 CNA、KpopStarz、setlist.fm 均记 Spring Day 为 12-22 场，本场未采用。"
       ],
-      "lastVerifiedAt": "2026-10-15",
-      "moments": []
+      "sources": [
+        "gma-singapore-d3",
+        "tatler-singapore",
+        "kpopstarz-singapore-d4",
+        "bandwagon-singapore-moments"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "moments": [],
+      "notesEn": [
+        "Three surprise songs this night, all from Skool Luv Affair (2014). Bandwagon mentions Spring Day after this night’s songs, but CNA, KpopStarz and setlist.fm place Spring Day on Dec 22; not used here."
+      ]
     },
     {
       "showId": "arirang-2026-12-22-singapore",
@@ -3041,17 +3076,37 @@
       "countryCode": "SG",
       "region": "asia",
       "venue": "Singapore National Stadium",
-      "status": "UPCOMING",
-      "surpriseSongs": [],
+      "status": "VERIFIED",
+      "surpriseSongs": [
+        {
+          "songId": "my-universe",
+          "slot": 1,
+          "form": "unspecified"
+        },
+        {
+          "songId": "spring-day",
+          "slot": 2,
+          "form": "unspecified"
+        }
+      ],
       "fullSetlist": null,
       "setlistChanges": [],
-      "notes": [],
-      "sources": [
-        "wiki",
-        "livenation"
+      "notes": [
+        "演唱顺序按 setlist.fm 与 KpopStarz（My Universe 在前）；CNA 报道列名顺序相反，未说明先后。"
       ],
-      "lastVerifiedAt": "2026-10-15",
-      "moments": []
+      "sources": [
+        "cna-singapore-wrapup",
+        "kpopstarz-singapore-d4",
+        "setlistfm-singapore-d4",
+        "bandwagon-singapore-moments"
+      ],
+      "lastVerifiedAt": "2026-12-25",
+      "moments": [
+        "IShowSpeed 惊喜登场开场 · IShowSpeed Opens the Show"
+      ],
+      "notesEn": [
+        "Order follows setlist.fm and KpopStarz (My Universe first); CNA lists the two songs in reverse without stating the order."
+      ]
     },
     {
       "showId": "arirang-2026-12-26-jakarta",

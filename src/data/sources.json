@@ -112,5 +112,41 @@
     "url": "https://khanlist.com/story/bts-arirang-singapore-concert-k-pop-royalty-and-armys-bring-c660b4f2",
     "type": "media",
     "accessedAt": "2026-12-18"
+  },
+  "tatler-singapore": {
+    "label": "Tatler Asia · BTS’ Arirang World Tour takes over Singapore",
+    "url": "https://www.tatlerasia.com/lifestyle/entertainment/bts-arirang-world-tour-takes-over-singapore",
+    "type": "media",
+    "accessedAt": "2026-12-25"
+  },
+  "kpopstarz-singapore-d4": {
+    "label": "KpopStarz · BTS Bring Back ‘My Universe’ and ‘Spring Day’ on Their Final Night in Singapore",
+    "url": "https://www.kpopstarz.com/articles/323675/20261222/bts-singapore-concert-setlist-my-universe-spring-day.htm",
+    "type": "media",
+    "accessedAt": "2026-12-25"
+  },
+  "bandwagon-singapore-moments": {
+    "label": "Bandwagon · Unforgettable moments from BTS’ Singapore takeover",
+    "url": "https://www.bandwagon.asia/articles/sm-lee-s-admin-ishowspeed-a-viral-aunty-more-12-unforgettable-moments-from-bts-singapore-takeover",
+    "type": "media",
+    "accessedAt": "2026-12-25"
+  },
+  "gma-singapore-d3": {
+    "label": "GMA News · BTS live in Singapore",
+    "url": "https://www.gmanetwork.com/news/lifestyle/content/1013300/bts-live-in-singapore-a-show-that-made-army-fall-in-love-with-the-bangtan-boys-all-over-again/story/",
+    "type": "media",
+    "accessedAt": "2026-12-25"
+  },
+  "cna-singapore-wrapup": {
+    "label": "CNA（KhanList 转载）· BTS’ Singapore concerts are over: Key takeaways",
+    "url": "https://khanlist.com/story/bts-singapore-concerts-are-over-key-takeaways-from-the-aaa6d26e",
+    "type": "media",
+    "accessedAt": "2026-12-25"
+  },
+  "setlistfm-singapore-d4": {
+    "label": "setlist.fm · BTS at National Stadium, Singapore (2026-12-22)",
+    "url": "https://www.setlist.fm/setlist/bts/2026/national-stadium-singapore-singapore-33746465.html",
+    "type": "database",
+    "accessedAt": "2026-12-25"
   }
 }

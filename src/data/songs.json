@@ -1656,5 +1656,34 @@
     "year": 2023,
     "kind": "catalog",
     "released": "2023-05-12"
+  },
+  {
+    "songId": "intro-skool-luv-affair",
+    "title": "Intro: Skool Luv Affair",
+    "titleKo": null,
+    "aliases": [
+      "skool luv affair intro",
+      "intro skool luv affair"
+    ],
+    "album": "Skool Luv Affair",
+    "year": 2014,
+    "kind": "catalog",
+    "released": "2014-02-12",
+    "hideFromUnplayed": true
+  },
+  {
+    "songId": "my-universe",
+    "title": "My Universe",
+    "titleKo": null,
+    "aliases": [
+      "我的宇宙",
+      "coldplay my universe",
+      "Coldplay × BTS"
+    ],
+    "album": "My Universe（Coldplay × BTS 单曲）",
+    "year": 2021,
+    "kind": "catalog",
+    "released": "2021-09-24",
+    "hideFromUnplayed": true
   }
 ]
